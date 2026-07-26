@@ -1,0 +1,14 @@
+select * from persons_person where "NumberDocument" = '76058293'
+
+
+select * from public.transactions_transaction where "NumberDocumentExternalPerson" = '76058293'
+select * from "persons_person_Company" where "from_person_id" = 6266
+select * from "persons_person_Profile" where "person_id" = 6266
+select * from "persons_personofcompany" where "Contact_id" = 6266
+select * from "persons_address" where "Contact_id" = 6266
+select * from "statementsofaccounts_accounttocharge" where "ExternalPersonId_id" = 6266
+33953
+
+6264
+6266
+

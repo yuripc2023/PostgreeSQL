@@ -1,0 +1,6 @@
+select * from public.persons_person where "NumberDocument" = '44806871'
+1615
+
+select * from public.statementsofaccounts_accounttocharge 
+where "ExternalPersonId_id" = 1615
+limit 10
